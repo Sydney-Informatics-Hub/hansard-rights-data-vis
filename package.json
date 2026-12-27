@@ -23,7 +23,8 @@
     "@observablehq/framework": {
       "esbuild": "^0.28.2",
       "jsdom": "^27.4.0",
-      "tar": "^8.2.2"
+      "tar": "^8.2.2",
+      "@rollup/plugin-commonjs": "^29.1.2"
     },
     "glob@^10": "^15.0.16"
   }
