@@ -9,14 +9,22 @@
     "observable": "observable"
   },
   "dependencies": {
-    "@observablehq/framework": "^1.7.0",
+    "@observablehq/framework": "^1.13.4",
     "d3-dsv": "^3.0.1",
     "d3-time-format": "^4.1.0"
   },
   "devDependencies": {
-    "rimraf": "^5.0.5"
+    "rimraf": "^6.1.6"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
+  },
+  "overrides": {
+    "@observablehq/framework": {
+      "esbuild": "^0.28.2",
+      "jsdom": "^27.4.0",
+      "tar": "^8.2.2"
+    },
+    "glob@^10": "^15.0.16"
   }
 }
